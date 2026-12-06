@@ -6,7 +6,7 @@ Computer Engineering graduate from the University of Sri Jayewardenepura.
 I build full-stack web apps and AI agents, from React/Next.js frontends to FastAPI backends with LLMs and RAG, deployed on AWS. I spent 7 months as a Software Engineering Intern at [Cogntix](https://cogntix.com/), working on four live products.
 
 🏆 Finalist (Top 100 Teams), NBQSA National ICT Awards 2026
-🔍 Open to full-stack and AI/agentic engineering roles
+💼 Currently freelancing · 🔍 Open to full-stack and AI/agentic engineering roles
 
 ## 🛠 Tech Stack
 
