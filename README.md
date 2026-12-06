@@ -30,11 +30,15 @@ I build full-stack web apps and AI agents, from React/Next.js frontends to FastA
 
 ## 💼 Experience
 
-**Freelance Software Developer (2025 – Present)** <!-- TODO: fix the start date -->
-Building [one-line description of the project, e.g. "a booking web app for a client"] using [your stack]. Responsible for [what you do: design, development, deployment, client communication].
+**Freelance Software Developer (2025 – Present)**
+Currently building and delivering custom full-stack and AI solutions for clients.
+Developing responsive web applications, REST APIs, AI workflows, RAG systems and automation.
+Working directly with clients from requirements and design through development, deployment and handover.
 
 **Software Engineering Intern, [Cogntix](https://cogntix.com/) (Mar – Sep 2025)**
-Built features across a theatre booking platform, an AI candidate screening platform, a company website and a mobile top-up platform. Worked with pull requests and code reviews, and deployed to AWS.
+Built four live products across React, Next.js, Node.js, Express and AWS.
+Delivered theatre booking portals, an AI-assisted screening platform, a company website and a mobile top-up platform.
+Worked with pull requests, code reviews, deployments, API documentation and release notes.
 
 ## 📫 Let's Connect
 
