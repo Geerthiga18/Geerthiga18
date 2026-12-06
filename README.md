@@ -3,7 +3,7 @@
 **Software Engineer | Full-Stack & AI/Agentic Development**
 Computer Engineering graduate from the University of Sri Jayewardenepura.
 
-I build full-stack web apps and AI agents, from React/Next.js frontends to FastAPI backends with LLMs and RAG, deployed on AWS. I spent 7 months as a Software Engineering Intern at [Cogntix](https://cogntix.com/), working on four live products.
+I build full-stack web apps and AI agents, from React/Next.js frontends to FastAPI backends with LLMs and RAG, deployed on AWS. After a 7-month internship at [Cogntix](https://cogntix.com/) working on four live products, I'm now working as a **freelance developer** on a client project.
 
 🏆 Finalist (Top 100 Teams), NBQSA National ICT Awards 2026
 💼 Currently freelancing · 🔍 Open to full-stack and AI/agentic engineering roles
@@ -29,6 +29,9 @@ I build full-stack web apps and AI agents, from React/Next.js frontends to FastA
 | **ShopEase** | Full online shopping platform with inventory, orders, accounts and payments. | React, Node.js, Express, MongoDB | [Code](https://github.com/Geerthiga18/ShopEase) · [Demo](https://drive.google.com/file/d/13ivJYxNjqGh4KHDes6JRWoU1sEWHzsJ0/view?usp=sharing) |
 
 ## 💼 Experience
+
+**Freelance Software Developer (2025 – Present)** <!-- TODO: fix the start date -->
+Building [one-line description of the project, e.g. "a booking web app for a client"] using [your stack]. Responsible for [what you do: design, development, deployment, client communication].
 
 **Software Engineering Intern, [Cogntix](https://cogntix.com/) (Mar – Sep 2025)**
 Built features across a theatre booking platform, an AI candidate screening platform, a company website and a mobile top-up platform. Worked with pull requests and code reviews, and deployed to AWS.
