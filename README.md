@@ -1,7 +1,7 @@
 # Hi, I'm Geerthiga 👋
 
 **Software Engineer | Full-Stack & AI/Agentic Development**
-Computer Engineering graduate from the University of Sri Jayewardenepura 🇱🇰 based in Jaffna, Sri Lanka.
+Computer Engineering graduate from the University of Sri Jayewardenepura.
 
 I build full-stack web apps and AI agents, from React/Next.js frontends to FastAPI backends with LLMs and RAG, deployed on AWS. I spent 7 months as a Software Engineering Intern at [Cogntix](https://cogntix.com/), working on four live products.
 
