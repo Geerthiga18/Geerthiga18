@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Geerthiga 👋
 
-<!--
-**Geerthiga18/Geerthiga18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Full-Stack & AI/Agentic Development**
+Computer Engineering graduate from the University of Sri Jayewardenepura 🇱🇰 based in Jaffna, Sri Lanka.
 
-Here are some ideas to get you started:
+I build full-stack web apps and AI agents, from React/Next.js frontends to FastAPI backends with LLMs and RAG, deployed on AWS. I spent 7 months as a Software Engineering Intern at [Cogntix](https://cogntix.com/), working on four live products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏆 Finalist (Top 100 Teams), NBQSA National ICT Awards 2026
+🔍 Open to full-stack and AI/agentic engineering roles
+
+## 🛠 Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,js,ts,react,nextjs,tailwind,nodejs,express,fastapi,spring,mongodb,postgres,docker,aws,git&perline=8" />
+</p>
+
+**AI:** LLMs · AI Agents · RAG · LangChain · OpenAI API · MCP · Pinecone · scikit-learn
+**Cloud/DevOps:** AWS (S3, CloudFront, Route 53, EC2) · Docker · Nginx · PM2
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech | Links |
+|---|---|---|---|
+| **Agentic Context Management** | Framework that cuts LLM token usage by managing agent context with structured memory. Includes a web app, VS Code extension and MCP server. | Python, FastAPI, Next.js, TypeScript, LangChain, MCP | [Code](https://github.com/HarishanA21/agentic_context_management) · [Demo](https://drive.google.com/file/d/1lE3BLLOaAGTVcciIbhlwIOlwsjTJYb4Q/view) |
+| **Conversational Support Agent** | RAG-based customer support chatbot with multi-turn memory and automated ticket escalation. | LangChain, OpenAI, Pinecone, FastAPI | [Code](https://github.com/Geerthiga18/Conversational-Customer-Support-Agent) |
+| **SmartLab** | Microservices lab equipment booking system with role-based access and approval workflows. | Java, Spring Boot, Spring Cloud, React, PostgreSQL, Docker | [Code](https://github.com/RubithaR/Equipment_booking) · [Demo](https://drive.google.com/file/d/1iWA8iKpQGZirj_OyTh89RUgd0BFfmvta/view?usp=sharing) |
+| **Learning Path Recommender** | Personalised, explainable study pathways based on learner progress and prerequisites. | Next.js, Node.js, MongoDB, Python | [Code](https://github.com/Geerthiga18/learningPathRecommender) · [Demo](https://drive.google.com/file/d/1o0Exc60xHcz7QtFnMCcOITTiNiVCVwVr/view?usp=sharing) |
+| **PredictMedi** | ML-based diabetes and heart disease risk screening. | React, FastAPI, MongoDB, scikit-learn | [Code](https://github.com/Geerthiga18/PredictMedi) · [Demo](https://drive.google.com/file/d/13EqCoV7dmkFPdCwVPZc0ldR1YcqZEgTB/view?usp=sharing) |
+| **ShopEase** | Full online shopping platform with inventory, orders, accounts and payments. | React, Node.js, Express, MongoDB | [Code](https://github.com/Geerthiga18/ShopEase) · [Demo](https://drive.google.com/file/d/13ivJYxNjqGh4KHDes6JRWoU1sEWHzsJ0/view?usp=sharing) |
+
+## 💼 Experience
+
+**Software Engineering Intern, [Cogntix](https://cogntix.com/) (Mar – Sep 2025)**
+Built features across a theatre booking platform, an AI candidate screening platform, a company website and a mobile top-up platform. Worked with pull requests and code reviews, and deployed to AWS.
+
+## 📫 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/geerthiga-shanmugavadivel-879868244/) · [Portfolio](https://geerthiga-portfolio.vercel.app) · [Email](mailto:geerthishan@gmail.com)
